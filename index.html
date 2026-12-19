@@ -1,0 +1,1637 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="서로지 · 제왕절개 출산가방 &amp; 신생아 준비물 체크리스트">
+<meta property="og:description" content="첫째 응급 제왕 경험 둘째맘이 추린 필수 체크리스트. 내 폰에 체크 상태가 자동 저장돼요.">
+<title>출산가방 · 신생아 준비물</title>
+<style>
+  :root {
+    --ground: #F6F7F9;
+    --card: #FFFFFF;
+    --fill: #F3F4F6;
+    --text: #111214;
+    --quiet: #6B7078;
+    --faint: #9AA0A8;
+    --key: #000000;
+    --on-key: #FFFFFF;
+    --green: #16A34A;
+    --amber: #D97706;
+    --red: #DC2626;
+    --radius-card: 20px;
+    --radius-in: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101114;
+      --card: #1B1D22;
+      --fill: rgb(255 255 255 / .07);
+      --text: #F4F5F7;
+      --quiet: #B6BAC4;
+      --faint: #7E8490;
+      --key: #F4F5F7;
+      --on-key: #111214;
+      --green: #4ADE80;
+      --amber: #FBBF24;
+      --red: #F87171;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--text);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px 16px calc(32px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  @media (min-width: 680px) {
+    .wrap {
+      max-width: 960px;
+      padding: 24px 24px calc(40px + env(safe-area-inset-bottom));
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+  }
+  @media (max-width: 679px) {
+    .grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+  }
+
+  /* Top segmented tabs */
+  .tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 4px;
+    border-radius: 999px;
+    background: var(--fill);
+  }
+  .tab-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--quiet);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    height: 44px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 140ms ease-out, color 140ms ease-out, transform 120ms ease-out;
+    white-space: nowrap;
+  }
+  .tab-btn.active {
+    background: var(--card);
+    color: var(--text);
+    box-shadow: 0 1px 4px rgb(0 0 0 / .08);
+  }
+  @media (prefers-color-scheme: dark) {
+    .tab-btn.active {
+      background: #2C303A;
+      box-shadow: 0 1px 4px rgb(0 0 0 / .35);
+    }
+  }
+  .tab-btn:active { transform: scale(.98); }
+
+  .sec-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--quiet);
+    background: var(--fill);
+    padding: 3px 8px;
+    border-radius: 999px;
+    margin-left: 6px;
+    vertical-align: 1px;
+    white-space: nowrap;
+  }
+
+  .tip-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .tip-row {
+    padding: 10px 12px;
+    border-radius: var(--radius-in);
+    background: var(--fill);
+    font-size: 13.5px;
+    line-height: 1.4;
+  }
+  .tip-row strong {
+    font-weight: 600;
+    margin-right: 6px;
+  }
+  .tip-row span {
+    color: var(--quiet);
+  }
+
+  /* Hero backdrop card */
+  .hero {
+    background: linear-gradient(135deg, #1B4B5A 0%, #243B55 55%, #162436 100%);
+    border-radius: var(--radius-card);
+    padding: 22px 20px;
+    color: #FFFFFF;
+    overflow: hidden;
+  }
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .hero h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  .hero-sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: rgb(255 255 255 / .78);
+    line-height: 1.4;
+  }
+  .stat {
+    text-align: right;
+    flex-shrink: 0;
+  }
+  .stat-num {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+  .stat-den {
+    font-size: 18px;
+    font-weight: 500;
+    color: rgb(255 255 255 / .72);
+    margin-left: 2px;
+  }
+  .stat-pct {
+    font-size: 12px;
+    color: rgb(255 255 255 / .72);
+    margin-top: 2px;
+  }
+  .bar-track {
+    margin-top: 16px;
+    height: 8px;
+    border-radius: 999px;
+    background: rgb(255 255 255 / .22);
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    background: #FFFFFF;
+    transition: width 200ms ease-out;
+  }
+  .hero-tip {
+    margin-top: 14px;
+    padding: 11px 13px;
+    border-radius: var(--radius-in);
+    background: rgb(255 255 255 / .14);
+    font-size: 13px;
+    line-height: 1.45;
+    color: #FFFFFF;
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+  }
+  .hero-tip svg {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* Controls row */
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .chips {
+    display: flex;
+    gap: 6px;
+  }
+  .chip {
+    appearance: none;
+    border: 0;
+    background: var(--fill);
+    color: var(--quiet);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    height: 38px;
+    padding: 0 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 120ms ease-out, opacity 120ms ease-out;
+  }
+  .chip.active {
+    background: var(--key);
+    color: var(--on-key);
+  }
+  .chip:active, .btn:active, .item:active, .acc-head:active {
+    transform: scale(.97);
+  }
+
+  .btn-reset {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--quiet);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    height: 38px;
+    padding: 0 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: transform 120ms ease-out;
+  }
+  .btn-reset svg { width: 15px; height: 15px; }
+
+  .confirm-bar {
+    display: none;
+    background: var(--card);
+    border-radius: var(--radius-in);
+    padding: 12px 14px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 13px;
+  }
+  .confirm-bar.open { display: flex; }
+  .confirm-actions { display: flex; gap: 6px; flex-shrink: 0; }
+  .btn {
+    appearance: none;
+    border: 0;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 120ms ease-out;
+  }
+  .btn-quiet { background: var(--fill); color: var(--text); }
+  .btn-danger { background: var(--red); color: #FFFFFF; }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border-radius: var(--radius-card);
+    padding: 18px 16px;
+    min-width: 0;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .card-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .card-pic-emoji {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    font-size: 19px;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+  .card-pic {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+  .card-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+  }
+  .card-count {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--quiet);
+    flex-shrink: 0;
+  }
+
+  /* Checklist rows */
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 11px 8px;
+    margin: 0 -8px;
+    border-radius: var(--radius-in);
+    min-height: 46px;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 120ms ease-out, opacity 160ms ease-out;
+  }
+  .item.hidden { display: none; }
+  .item-body {
+    flex: 1;
+    min-width: 0;
+  }
+  .item-name {
+    font-size: 14.5px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: var(--text);
+  }
+  .item-note {
+    font-size: 12.5px;
+    color: var(--quiet);
+    line-height: 1.35;
+    margin-top: 2px;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--amber);
+    margin-left: 6px;
+    vertical-align: 1px;
+  }
+  .badge-soft {
+    color: var(--quiet);
+  }
+  .sec-add-toggle {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--quiet);
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    height: 36px;
+    padding: 0 8px;
+    margin: 6px -8px -4px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    transition: transform 120ms ease-out;
+  }
+  .sec-add-toggle:active { transform: scale(.97); }
+  .sec-add-toggle svg { width: 15px; height: 15px; }
+  .sec-add-form {
+    display: none;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .sec-add-form.open { display: flex; }
+  .sec-add-form .add-input {
+    height: 40px;
+    font-size: 13.5px;
+    padding: 0 12px;
+  }
+  .sec-add-form .add-btn {
+    height: 40px;
+    font-size: 13.5px;
+    padding: 0 14px;
+  }
+
+  .cb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 7px;
+    border: 1.5px solid var(--faint);
+    background: transparent;
+    flex-shrink: 0;
+    margin: 1px 0 0;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 140ms ease-out, border-color 140ms ease-out;
+  }
+  .cb:checked {
+    background: var(--key);
+    border-color: var(--key);
+  }
+  .cb:checked::after {
+    content: "";
+    position: absolute;
+    left: 6.5px;
+    top: 3px;
+    width: 6px;
+    height: 10px;
+    border: solid var(--on-key);
+    border-width: 0 2.2px 2.2px 0;
+    transform: rotate(42deg);
+  }
+  .item.checked .item-name {
+    color: var(--faint);
+    text-decoration: line-through;
+  }
+  .item.checked .item-note {
+    color: var(--faint);
+  }
+
+  .del-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--faint);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    margin-top: -3px;
+  }
+  .del-btn svg { width: 16px; height: 16px; }
+
+  /* Provided accordion */
+  .acc-head {
+    width: 100%;
+    appearance: none;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    color: inherit;
+    font-family: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    cursor: pointer;
+    text-align: left;
+    min-height: 44px;
+    transition: transform 120ms ease-out;
+  }
+  .acc-chev {
+    width: 18px;
+    height: 18px;
+    color: var(--quiet);
+    transition: transform 180ms ease-out;
+    flex-shrink: 0;
+  }
+  .acc-head[aria-expanded="true"] .acc-chev {
+    transform: rotate(180deg);
+  }
+  .acc-body {
+    display: none;
+    margin-top: 10px;
+  }
+  .acc-body.open { display: block; }
+  .prov-row {
+    padding: 10px 12px;
+    border-radius: var(--radius-in);
+    background: var(--fill);
+    margin-bottom: 6px;
+    font-size: 13.5px;
+    line-height: 1.4;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .prov-row.checked .prov-text strong,
+  .prov-row.checked .prov-text span {
+    color: var(--faint);
+    text-decoration: line-through;
+  }
+  .prov-cb {
+    margin-top: 2px;
+  }
+  .prov-row:last-child { margin-bottom: 0; }
+  .prov-text {
+    flex: 1;
+    min-width: 0;
+    cursor: pointer;
+    padding: 2px 0;
+  }
+  .prov-text strong { font-weight: 600; margin-right: 6px; }
+  .prov-text span { color: var(--quiet); }
+  .prov-actions {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    flex-shrink: 0;
+    margin: -4px -6px -4px 0;
+  }
+  .icon-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--faint);
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 120ms ease-out;
+  }
+  .icon-btn:active { transform: scale(.92); }
+  .icon-btn svg { width: 15px; height: 15px; }
+  .prov-edit {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+  }
+  .prov-edit-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .prov-input {
+    appearance: none;
+    border: 0;
+    background: var(--card);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13.5px;
+    height: 40px;
+    padding: 0 11px;
+    border-radius: 10px;
+    width: 100%;
+    outline: none;
+  }
+  .prov-input:focus { box-shadow: 0 0 0 2px var(--key); }
+  .prov-edit-btns {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+  }
+  .prov-add {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--fill);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .prov-add-row {
+    display: flex;
+    gap: 6px;
+  }
+  .prov-add-row .add-input {
+    height: 40px;
+    font-size: 13.5px;
+  }
+  .prov-add-row .add-btn {
+    height: 40px;
+    font-size: 13.5px;
+    padding: 0 14px;
+  }
+  .prov-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--quiet);
+  }
+  .prov-restore {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--quiet);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 8px;
+    margin: -6px -8px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .prov-confirm {
+    display: none;
+    margin-top: 8px;
+    padding: 10px 12px;
+    border-radius: var(--radius-in);
+    background: var(--fill);
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12.5px;
+  }
+  .prov-confirm.open { display: flex; }
+  .acc-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    font-size: 12.5px;
+    color: var(--quiet);
+  }
+
+  /* Add custom item */
+  .add-form {
+    display: flex;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  .add-input {
+    appearance: none;
+    border: 0;
+    background: var(--fill);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    height: 44px;
+    padding: 0 14px;
+    border-radius: var(--radius-in);
+    flex: 1;
+    min-width: 0;
+    outline: none;
+  }
+  .add-input::placeholder { color: var(--faint); }
+  .add-input:focus { box-shadow: 0 0 0 2px var(--key); }
+  .add-btn {
+    appearance: none;
+    border: 0;
+    background: var(--key);
+    color: var(--on-key);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    height: 44px;
+    padding: 0 18px;
+    border-radius: var(--radius-in);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: transform 120ms ease-out;
+  }
+  .add-btn:active { transform: scale(.97); }
+
+  .empty-msg {
+    font-size: 13px;
+    color: var(--quiet);
+    padding: 10px 0 4px;
+    display: none;
+  }
+  .empty-msg.show { display: block; }
+
+  .foot {
+    text-align: center;
+    font-size: 12px;
+    color: var(--quiet);
+    line-height: 1.5;
+    padding: 6px 8px 0;
+  }
+  .glyph { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="tabs" role="tablist" aria-label="체크리스트 탭">
+    <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="bag">제왕절개 출산가방</button>
+    <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="newborn">신생아 준비물</button>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-top">
+      <div>
+        <h1 id="heroTitle">제왕절개 출산가방</h1>
+        <p class="hero-sub" id="heroSub">4박 5일 겨울 입원 기준 · 체크 상태가 자동 저장돼요</p>
+      </div>
+      <div class="stat">
+        <div class="stat-num"><span id="doneCount">0</span><span class="stat-den">/<span id="totalCount">0</span></span></div>
+        <div class="stat-pct" id="pctText">0% 완료</div>
+      </div>
+    </div>
+    <div class="bar-track"><div class="bar-fill" id="barFill"></div></div>
+    <div class="hero-tip" id="heroTip">
+      <svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>
+      <div id="heroTipText"><strong>입원실 예약 팁</strong> 병원에 따라 <strong>입원 전날</strong> 앱이나 문자로 입원실을 선착순 예약하는 곳이 있어요. 미리 안내를 확인해 두세요.</div>
+    </div>
+  </section>
+
+  <div class="controls">
+    <div class="chips" role="tablist">
+      <button class="chip active" data-filter="all">전체</button>
+      <button class="chip" data-filter="todo">미완료</button>
+      <button class="chip" data-filter="done">완료</button>
+    </div>
+    <button class="btn-reset" id="resetToggle" type="button">
+      <svg class="glyph" aria-hidden="true"><use href="#glyph-rotate-ccw"></use></svg>
+      체크 초기화
+    </button>
+  </div>
+
+  <div class="confirm-bar" id="confirmBar">
+    <span id="confirmMsg">이 탭의 체크 표시를 모두 해제할까요?</span>
+    <div class="confirm-actions">
+      <button class="btn btn-quiet" id="confirmNo" type="button">취소</button>
+      <button class="btn btn-danger" id="confirmYes" type="button">초기화</button>
+    </div>
+  </div>
+
+  <section class="card" id="provCard">
+    <button class="acc-head" id="provToggle" type="button" aria-expanded="false">
+      <span class="card-title-wrap">
+        <span class="card-pic-emoji" aria-hidden="true">🏥</span>
+        <span class="card-title">병원 제공 · 안 챙겨도 되는 것</span>
+      </span>
+      <span class="acc-meta">
+        <span id="provMeta">수정 가능</span>
+        <svg class="glyph acc-chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg>
+      </span>
+    </button>
+    <div class="acc-body" id="provBody">
+      <div id="provList"></div>
+      <form class="prov-add" id="provAddForm">
+        <input class="add-input" id="provAddTitle" type="text" placeholder="병원 제공 품목 추가 (예: 수유쿠션)" maxlength="40" style="height:40px;font-size:13.5px;">
+        <div class="prov-add-row">
+          <input class="add-input" id="provAddDesc" type="text" placeholder="설명 (선택, 예: 병실 비치)" maxlength="60">
+          <button class="add-btn" type="submit">추가</button>
+        </div>
+      </form>
+      <div class="prov-foot">
+        <span>항목을 눌러 내용을 수정할 수 있어요</span>
+        <button class="prov-restore" id="provRestoreBtn" type="button">기본 목록으로</button>
+      </div>
+      <div class="prov-confirm" id="provConfirm">
+        <span>병원 제공 목록을 기본값으로 되돌릴까요?</span>
+        <div class="confirm-actions">
+          <button class="btn btn-quiet" id="provConfirmNo" type="button">취소</button>
+          <button class="btn btn-danger" id="provConfirmYes" type="button">되돌리기</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="nbTipsCard" style="display:none;">
+    <button class="acc-head" id="nbTipsToggle" type="button" aria-expanded="false">
+      <span class="card-title-wrap">
+        <span class="card-pic-emoji" aria-hidden="true">🐷</span>
+        <span class="card-title">지출 줄이는 핵심 3원칙</span>
+      </span>
+      <span class="acc-meta">
+        <span>3가지</span>
+        <svg class="glyph acc-chev" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg>
+      </span>
+    </button>
+    <div class="acc-body" id="nbTipsBody">
+      <div class="tip-list">
+        <div class="tip-row"><strong>1. 당근마켓 먼저 보기</strong><span>아기 침대·기저귀 갈이대·모빌·바구니 카시트는 사용 기간이 짧아 중고로 70% 이상 아낄 수 있어요.</span></div>
+        <div class="tip-row"><strong>2. 증정품 먼저 체크</strong><span>병원·조리원에서 주는 배냇저고리·젖병·겉싸개 확인 후 모자란 것만 추가하세요.</span></div>
+        <div class="tip-row"><strong>3. 출산 후 주문</strong><span>젖병·분유·기저귀 1단계는 아기 성향·체중에 맞춰 조리원에서 주문해도 충분해요.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid" id="sections"></div>
+
+  <section class="card">
+    <div class="card-head">
+      <div class="card-title-wrap">
+        <span class="card-pic-emoji" aria-hidden="true">📝</span>
+        <h2 class="card-title">직접 추가한 준비물</h2>
+      </div>
+      <span class="card-count" id="customCount">0/0</span>
+    </div>
+    <div class="list" id="customList"></div>
+    <div class="empty-msg" id="customEmpty">따로 챙길 물건이 있으면 아래에서 추가해 보세요.</div>
+    <form class="add-form" id="addForm">
+      <input class="add-input" id="addInput" type="text" placeholder="예: 보호자 슬리퍼, 좋아하는 간식" maxlength="60">
+      <button class="add-btn" type="submit">추가</button>
+    </form>
+  </section>
+
+  <p class="foot" id="footText">
+    4박 5일 겨울 제왕절개 입원 기준 참고 체크리스트예요.<br>
+    병원마다 제공 품목이 달라질 수 있어 위 목록에서 직접 수정할 수 있어요.
+  </p>
+</div>
+
+<script>
+(function () {
+  var TABS = {
+    bag: {
+      title: "제왕절개 출산가방",
+      sub: "4박 5일 겨울 입원 기준 · 체크 상태가 자동 저장돼요",
+      tip: '<strong>입원실 예약 팁</strong> 병원에 따라 <strong>입원 전날</strong> 앱이나 문자로 입원실을 선착순 예약하는 곳이 있어요. 미리 안내를 확인해 두세요.',
+      placeholder: "예: 보호자 슬리퍼, 좋아하는 간식",
+      confirmMsg: "출산가방 체크 표시를 모두 해제할까요?",
+      foot: "4박 5일 겨울 제왕절개 입원 기준 참고 체크리스트예요.<br>병원마다 제공 품목이 달라질 수 있어 위 목록에서 직접 수정할 수 있어요.",
+      chkPrefix: "chk_",
+      customKey: "custom_items_list_v1",
+      customChkPrefix: "chk_c_",
+      sections: [
+        {
+          id: "carrier",
+          title: "미리 캐리어에 넣어 둘 것",
+          pic: "suitcase",
+          items: [
+            { id: "spoon", name: "개인 수저세트", note: "병원 확인 필요", badge: "병원 확인 필요", badgeSoft: true },
+            { id: "straw", name: "구부러지는 빨대 + 대형 텀블러", note: "수술 후 누워서 물 마실 때 필수 (정수기가 복도 밖) · 또는 뽀로로 보리차 음료", req: true },
+            { id: "humidifier", name: "미니 가습기", note: "선택사항 · 온돌난방이라 겨울 병실이 건조할 때 유용", badge: "선택사항", badgeSoft: true },
+            { id: "overnight", name: "입는 오버나이트 1~2팩", note: "병원 산모패드보다 착용이 편해요" },
+            { id: "tissues", name: "마이비데 · 물티슈 · 각티슈 · 샤워티슈 · 가글", note: "입원 중 위생 관리용" },
+            { id: "binder", name: "복대", note: "병원 것 or 개인 준비" },
+            { id: "stockings", name: "압박스타킹 (허벅지형)", note: "병원 것 or 개인 준비" },
+            { id: "slippers", name: "산모 및 보호자 슬리퍼", note: "선택사항", badge: "선택사항", badgeSoft: true },
+            { id: "towel", name: "수건 3~4장", note: "병원 기본 제공은 1장" },
+            { id: "clothes", name: "수유브라 · 수유팬티 · 발목 널널한 양말 · 가디건", note: "부종 대비 발목 조이지 않는 걸로" },
+            { id: "charger", name: "멀티탭 · 긴 충전 케이블 · 이어폰", note: "침대에서 닿는 길이 추천" },
+            { id: "bedding", name: "보호자 침구 (이불·베개)", note: "간이매트는 있어도 침구 미제공 안내" }
+          ]
+        },
+        {
+          id: "baby",
+          title: "아기 퇴원 · 모유수유 시 추가",
+          pic: "baby-bottle",
+          items: [
+            { id: "baby_clothes", name: "아기 퇴원복 세트", note: "배냇저고리/우주복·손싸개·모자·겉싸개" },
+            { id: "carseat", name: "카시트", note: "퇴원 날 차량에 장착" },
+            { id: "milk_pack", name: "모유저장팩", note: "유축 후 신생아실 전달용" },
+            { id: "bottle_wash", name: "개인 젖병세제 · 수세미", note: "깔대기 등 다용도실 직접 세척·소독 시" },
+            { id: "scar_care", name: "스테리스트립 · 실리콘 시트 (집 보관)", note: "입원 중 미사용, 퇴원·실밥 제거 후 집에서 사용" }
+          ]
+        },
+        {
+          id: "lastmin",
+          title: "출발 직전에 챙길 것",
+          pic: "checklist-clipboard",
+          items: [
+            { id: "docs", name: "산모수첩 · 신분증 · 지갑", note: "입원 수속 시 필수", req: true },
+            { id: "toiletries", name: "세면도구 · 기초화장품 · 립밤 · 머리끈 · 집게핀", note: "건조한 병실용 립밤 추천" },
+            { id: "meds", name: "복용 중인 영양제 · 안경/렌즈", note: "수술 전 렌즈는 빼야 해요" },
+            { id: "jewelry", name: "악세서리 · 피어싱 전부 제거", note: "수술 전 모두 빼고 오기", req: true }
+          ]
+        }
+      ]
+    },
+    newborn: {
+      title: "신생아 준비물",
+      sub: "꼭 필요한 것만 남긴 미니멀 리스트 · 체크 상태가 자동 저장돼요",
+      tip: '<strong>미니멀 팁</strong> 첫째 때 다 사고 후회한 경험 기준으로 꼭 필요한 것만 추렸어요. 아래 <strong>지출 줄이는 3원칙</strong>도 같이 확인해 보세요.',
+      placeholder: "예: 역방쿠, 아기 기저귀 1단계",
+      confirmMsg: "신생아 준비물 체크 표시를 모두 해제할까요?",
+      foot: "실속형 미니멀 신생아 준비물 참고 체크리스트예요.<br>아기 성향과 가정 환경에 맞춰 아래에서 항목을 추가해 써 보세요.",
+      chkPrefix: "chk_nb_",
+      customKey: "custom_nb_items_list_v1",
+      customChkPrefix: "chk_nb_c_",
+      sections: [
+        {
+          id: "nb_bath",
+          title: "목욕 · 위생",
+          tag: "실속형 세팅",
+          pic: "bathtub",
+          items: [
+            { id: "bath_tub", name: "아기 욕조", note: "말랑하니 헹굼욕조 2개 세트, 다이소 욕조 2개, 또는 메인(온다베이비·슈너글) + 헹굼 대야 조합" },
+            { id: "bath_wash", name: "대용량 올인원 워시 · 고보습 로션", note: "각 1개로 충분해요 · 일리윤 추천" },
+            { id: "bath_towel", name: "목욕 수건", note: "천기저귀·속싸개로 대체 가능 (별도 구매 시 2장 내외)" },
+            { id: "bepanthen", name: "비판텐 연고", note: "신생아 발진 대비 (약국 구매)" },
+            { id: "thermometer", name: "비접촉 / 귀 체온계", note: "브라운 등 신생아 열 체크 필수", req: true },
+            { id: "nail", name: "전동 네일 트리머 or 손톱깎이", note: "아기 손톱 관리용" },
+            { id: "nose", name: "콧물 흡입기", note: "노시부 등" },
+            { id: "bidet", name: "아기 비데 & 필터 수전", note: "엄마 손목 보호 필수템" }
+          ]
+        },
+        {
+          id: "nb_bed",
+          title: "침실 · 가구",
+          tag: "중고 권장",
+          pic: "bed",
+          items: [
+            { id: "crib", name: "아기 침대", note: "최대 6개월 사용 · 당근마켓 중고 강력 추천 (이케아·리안 등)" },
+            { id: "changing", name: "기저귀 갈이대", note: "허리 통증 방지 (좁으면 침대·식탁으로 대체 가능)" },
+            { id: "swaddle", name: "속싸개", note: "찍찍이형·양막 주머니형이 편리 (겉싸개는 병원 사은품 활용)" },
+            { id: "humidifier", name: "가습기", note: "겨울철 온도보다 중요한 습도 조절용", req: true }
+          ]
+        },
+        {
+          id: "nb_clothes",
+          title: "의류 · 세탁",
+          pic: "laundry-basket",
+          items: [
+            { id: "romper", name: "배냇저고리 1~2벌", note: "선물용 위주 소량만 준비" },
+            { id: "bodysuit", name: "바디슈트 4벌 내외", note: "활동성 좋은 걸로 (유니클로·H&M 등)" },
+            { id: "hankie", name: "밤부 손수건 20장 내외", note: "세탁 주기를 고려해 넉넉히" },
+            { id: "detergent", name: "아기 전용 세탁세제", note: "섬유유연제는 생략 권장", req: true }
+          ]
+        },
+        {
+          id: "nb_feed",
+          title: "수유 용품",
+          tag: "출산 후 구매 권장",
+          pic: "baby-bottle",
+          items: [
+            { id: "bottles", name: "젖병 · 1단계 젖꼭지", note: "병원·조리원 제공품 써 본 뒤 아기에게 맞는 걸로 1~2개씩 구매" },
+            { id: "formula", name: "분유", note: "병원·조리원에서 먹인 제품 확인 후 주문 권장" },
+            { id: "kettle", name: "분유포트", note: "온도 유지되는 심플한 제품 필수 (자동 출수는 선택)" },
+            { id: "sterilize", name: "젖병 건조대 · 소독기", note: "열탕 소독 후 건조대만 써도 무방 (보관 겸용 시 소독기 추천)" },
+            { id: "bottle_detergent", name: "젖병세정제 · 세척솔", note: "기본 세척용" }
+          ]
+        },
+        {
+          id: "nb_dev",
+          title: "발달 · 안전",
+          pic: "teddy-bear",
+          items: [
+            { id: "mobile", name: "타이니러브 모빌", note: "생후 21일 이후 사용 · 중고 추천" },
+            { id: "focus_book", name: "흑백 초점책", note: "생후 21일 이후 필수" },
+            { id: "basket_carseat", name: "바구니 카시트", note: "사용 기간이 매우 짧아 대여·중고 권장" },
+            { id: "lamp", name: "수유등", note: "밤중 수유·기저귀 케어용" },
+            { id: "babycam", name: "베이비캠", note: "아기 확인·심리적 안정용" }
+          ]
+        }
+      ]
+    }
+  };
+
+  var DEFAULT_PROV = [
+    { id: "p_gown", title: "산모복·장바구니·도넛방석", desc: "입원실 기본 제공" },
+    { id: "p_pad", title: "산모패드", desc: "장미기저귀 제공 (부족 시 추가 요청)" },
+    { id: "p_shampoo", title: "샴푸 서비스", desc: "제왕절개 3일차에 제공" },
+    { id: "p_pump", title: "유축기 대여", desc: "원내 대여 (깔대기는 별도 구매 가능)" },
+    { id: "p_gift", title: "기저귀·분유 선물", desc: "퇴원 전 하기스·일동후디스 앱 가입 인증 시 증정" }
+  ];
+  var PROV_KEY = "prov_items_v1";
+  var TAB_SESSION_KEY = "active_tab_v1";
+  var editingProvId = null;
+  var filter = "all";
+  var activeTab = "bag";
+  try {
+    var savedTab = sessionStorage.getItem(TAB_SESSION_KEY);
+    if (savedTab === "newborn" || savedTab === "bag") activeTab = savedTab;
+  } catch (e) {}
+
+  function curTab() { return TABS[activeTab]; }
+
+  function loadProv() {
+    try {
+      var raw = localStorage.getItem(PROV_KEY);
+      if (raw === null) return DEFAULT_PROV.map(function (it) { return { id: it.id, title: it.title, desc: it.desc }; });
+      var parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : DEFAULT_PROV.map(function (it) { return { id: it.id, title: it.title, desc: it.desc }; });
+    } catch (e) {
+      return DEFAULT_PROV.map(function (it) { return { id: it.id, title: it.title, desc: it.desc }; });
+    }
+  }
+  function saveProv(arr) {
+    try { localStorage.setItem(PROV_KEY, JSON.stringify(arr)); } catch (e) {}
+  }
+  function clearProv() {
+    try { localStorage.removeItem(PROV_KEY); } catch (e) {}
+  }
+
+  function loadSecCustom(secId) {
+    try {
+      var raw = localStorage.getItem("custom_sec_" + secId + "_v1");
+      var parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+  function saveSecCustom(secId, arr) {
+    try { localStorage.setItem("custom_sec_" + secId + "_v1", JSON.stringify(arr)); } catch (e) {}
+  }
+
+  function renderProv() {
+    var listEl = document.getElementById("provList");
+    var metaEl = document.getElementById("provMeta");
+    listEl.innerHTML = "";
+    var arr = loadProv();
+    var pDone = 0;
+    arr.forEach(function (it) { if (isChecked("chk_prov_" + it.id)) pDone++; });
+    metaEl.textContent = pDone + "/" + arr.length + " · 수정 가능";
+
+    if (arr.length === 0) {
+      var empty = document.createElement("div");
+      empty.className = "empty-msg show";
+      empty.textContent = "등록된 병원 제공 품목이 없어요. 아래에서 추가해 보세요.";
+      listEl.appendChild(empty);
+      return;
+    }
+
+    arr.forEach(function (it, idx) {
+      var row = document.createElement("div");
+      row.className = "prov-row";
+      var pKey = "chk_prov_" + it.id;
+      var checked = isChecked(pKey);
+      if (checked) row.classList.add("checked");
+
+      if (editingProvId === it.id) {
+        var form = document.createElement("form");
+        form.className = "prov-edit";
+
+        var tIn = document.createElement("input");
+        tIn.type = "text";
+        tIn.className = "prov-input";
+        tIn.value = it.title;
+        tIn.maxLength = 40;
+        tIn.placeholder = "품목 이름";
+
+        var dIn = document.createElement("input");
+        dIn.type = "text";
+        dIn.className = "prov-input";
+        dIn.value = it.desc || "";
+        dIn.maxLength = 60;
+        dIn.placeholder = "설명 (선택)";
+
+        var btns = document.createElement("div");
+        btns.className = "prov-edit-btns";
+
+        var cancelBtn = document.createElement("button");
+        cancelBtn.type = "button";
+        cancelBtn.className = "btn btn-quiet";
+        cancelBtn.textContent = "취소";
+        cancelBtn.addEventListener("click", function () {
+          editingProvId = null;
+          renderProv();
+        });
+
+        var saveBtn = document.createElement("button");
+        saveBtn.type = "submit";
+        saveBtn.className = "btn";
+        saveBtn.style.background = "var(--key)";
+        saveBtn.style.color = "var(--on-key)";
+        saveBtn.textContent = "저장";
+
+        btns.appendChild(cancelBtn);
+        btns.appendChild(saveBtn);
+        form.appendChild(tIn);
+        form.appendChild(dIn);
+        form.appendChild(btns);
+
+        form.addEventListener("submit", function (ev) {
+          ev.preventDefault();
+          var nt = tIn.value.trim();
+          if (!nt) { tIn.focus(); return; }
+          var current = loadProv();
+          if (current[idx]) {
+            current[idx].title = nt;
+            current[idx].desc = dIn.value.trim();
+            saveProv(current);
+          }
+          editingProvId = null;
+          renderProv();
+        });
+
+        row.appendChild(form);
+        listEl.appendChild(row);
+        setTimeout(function () { tIn.focus(); }, 0);
+        return;
+      }
+
+      var cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.className = "cb prov-cb";
+      cb.checked = checked;
+      cb.setAttribute("aria-label", it.title + " 확인");
+      cb.addEventListener("change", function () {
+        setChecked(pKey, cb.checked);
+        row.classList.toggle("checked", cb.checked);
+        var cur = loadProv();
+        var doneCnt = 0;
+        cur.forEach(function (x) { if (isChecked("chk_prov_" + x.id)) doneCnt++; });
+        metaEl.textContent = doneCnt + "/" + cur.length + " · 수정 가능";
+      });
+
+      var text = document.createElement("div");
+      text.className = "prov-text";
+      text.setAttribute("role", "button");
+      text.setAttribute("tabindex", "0");
+      var st = document.createElement("strong");
+      st.textContent = it.title;
+      text.appendChild(st);
+      if (it.desc) {
+        var sp = document.createElement("span");
+        sp.textContent = it.desc;
+        text.appendChild(sp);
+      }
+      text.addEventListener("click", function () {
+        editingProvId = it.id;
+        renderProv();
+      });
+
+      var acts = document.createElement("div");
+      acts.className = "prov-actions";
+
+      var editBtn = document.createElement("button");
+      editBtn.type = "button";
+      editBtn.className = "icon-btn";
+      editBtn.setAttribute("aria-label", "항목 수정");
+      editBtn.innerHTML = '<svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"></path></svg>';
+      editBtn.addEventListener("click", function () {
+        editingProvId = it.id;
+        renderProv();
+      });
+
+      var delBtn = document.createElement("button");
+      delBtn.type = "button";
+      delBtn.className = "icon-btn";
+      delBtn.setAttribute("aria-label", "항목 삭제");
+      delBtn.innerHTML = '<svg class="glyph" aria-hidden="true"><use href="#glyph-x"></use></svg>';
+      delBtn.addEventListener("click", function () {
+        var current = loadProv();
+        var removed = current[idx];
+        if (removed) {
+          try { localStorage.removeItem("chk_prov_" + removed.id); } catch (e) {}
+        }
+        current.splice(idx, 1);
+        saveProv(current);
+        renderProv();
+      });
+
+      acts.appendChild(editBtn);
+      acts.appendChild(delBtn);
+      row.appendChild(cb);
+      row.appendChild(text);
+      row.appendChild(acts);
+      listEl.appendChild(row);
+    });
+  }
+
+  function loadCustom() {
+    try {
+      var raw = localStorage.getItem(curTab().customKey);
+      var parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+  function saveCustom(arr) {
+    try { localStorage.setItem(curTab().customKey, JSON.stringify(arr)); } catch (e) {}
+  }
+  function isChecked(key) {
+    try { return localStorage.getItem(key) === "1"; } catch (e) { return false; }
+  }
+  function setChecked(key, val) {
+    try {
+      if (val) localStorage.setItem(key, "1");
+      else localStorage.removeItem(key);
+    } catch (e) {}
+  }
+
+  function makeRow(key, name, note, badgeOpt, onDelete) {
+    var label = document.createElement("label");
+    label.className = "item";
+    label.dataset.key = key;
+
+    var cb = document.createElement("input");
+    cb.type = "checkbox";
+    cb.className = "cb";
+    cb.checked = isChecked(key);
+    if (cb.checked) label.classList.add("checked");
+
+    var body = document.createElement("div");
+    body.className = "item-body";
+
+    var nm = document.createElement("div");
+    nm.className = "item-name";
+    nm.textContent = name;
+    if (badgeOpt && badgeOpt.text) {
+      var badge = document.createElement("span");
+      badge.className = "badge" + (badgeOpt.soft ? " badge-soft" : "");
+      badge.textContent = badgeOpt.text;
+      nm.appendChild(badge);
+    }
+    body.appendChild(nm);
+
+    if (note) {
+      var nt = document.createElement("div");
+      nt.className = "item-note";
+      nt.textContent = note;
+      body.appendChild(nt);
+    }
+
+    cb.addEventListener("change", function () {
+      setChecked(key, cb.checked);
+      label.classList.toggle("checked", cb.checked);
+      updateCounts();
+      applyFilter();
+    });
+
+    label.appendChild(cb);
+    label.appendChild(body);
+
+    if (typeof onDelete === "function") {
+      var del = document.createElement("button");
+      del.type = "button";
+      del.className = "del-btn";
+      del.setAttribute("aria-label", "항목 삭제");
+      del.innerHTML = '<svg class="glyph" aria-hidden="true"><use href="#glyph-x"></use></svg>';
+      del.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        onDelete();
+      });
+      label.appendChild(del);
+    }
+
+    return label;
+  }
+
+  function renderSections() {
+    var root = document.getElementById("sections");
+    root.innerHTML = "";
+    var tab = curTab();
+    tab.sections.forEach(function (sec) {
+      var card = document.createElement("section");
+      card.className = "card";
+      card.dataset.sec = sec.id;
+
+      var head = document.createElement("div");
+      head.className = "card-head";
+
+      var tw = document.createElement("div");
+      tw.className = "card-title-wrap";
+      var picMap = {
+        suitcase: "🧳",
+        "baby-bottle": "🍼",
+        clipboard: "📋",
+        bathtub: "🛁",
+        bed: "🛏️",
+        "laundry-basket": "🧺",
+        "teddy-bear": "🧸"
+      };
+      var pic = document.createElement("span");
+      pic.className = "card-pic-emoji";
+      pic.setAttribute("aria-hidden", "true");
+      pic.textContent = picMap[sec.pic] || "📌";
+      var h2 = document.createElement("h2");
+      h2.className = "card-title";
+      h2.textContent = sec.title;
+      if (sec.tag) {
+        var tg = document.createElement("span");
+        tg.className = "sec-tag";
+        tg.textContent = sec.tag;
+        h2.appendChild(tg);
+      }
+      tw.appendChild(pic);
+      tw.appendChild(h2);
+
+      var cnt = document.createElement("span");
+      cnt.className = "card-count";
+      cnt.id = "cnt_" + sec.id;
+
+      head.appendChild(tw);
+      head.appendChild(cnt);
+      card.appendChild(head);
+
+      var list = document.createElement("div");
+      list.className = "list";
+      sec.items.forEach(function (it) {
+        var bOpt = it.badge ? { text: it.badge, soft: !!it.badgeSoft } : (it.req ? { text: "필수", soft: false } : null);
+        list.appendChild(makeRow(tab.chkPrefix + it.id, it.name, it.note, bOpt));
+      });
+      var secCustom = loadSecCustom(sec.id);
+      secCustom.forEach(function (it, idx) {
+        var cKey = "chk_sec_" + sec.id + "_" + it.id;
+        list.appendChild(makeRow(cKey, it.name, "", null, function () {
+          var arr = loadSecCustom(sec.id);
+          var removed = arr[idx];
+          if (removed) {
+            try { localStorage.removeItem("chk_sec_" + sec.id + "_" + removed.id); } catch (e) {}
+          }
+          arr.splice(idx, 1);
+          saveSecCustom(sec.id, arr);
+          renderSections();
+          updateCounts();
+          applyFilter();
+        }));
+      });
+      card.appendChild(list);
+
+      var empty = document.createElement("div");
+      empty.className = "empty-msg";
+      empty.id = "empty_" + sec.id;
+      empty.textContent = "해당하는 항목이 없어요.";
+      card.appendChild(empty);
+
+      var addToggle = document.createElement("button");
+      addToggle.type = "button";
+      addToggle.className = "sec-add-toggle";
+      addToggle.innerHTML = '<svg class="glyph" aria-hidden="true"><use href="#glyph-plus"></use></svg>항목 추가';
+
+      var addForm = document.createElement("form");
+      addForm.className = "sec-add-form";
+      var addIn = document.createElement("input");
+      addIn.type = "text";
+      addIn.className = "add-input";
+      addIn.placeholder = sec.title + " 항목 추가";
+      addIn.maxLength = 60;
+      var addBtn = document.createElement("button");
+      addBtn.type = "submit";
+      addBtn.className = "add-btn";
+      addBtn.textContent = "추가";
+      addForm.appendChild(addIn);
+      addForm.appendChild(addBtn);
+
+      addToggle.addEventListener("click", function () {
+        var open = addForm.classList.toggle("open");
+        if (open) setTimeout(function () { addIn.focus(); }, 0);
+      });
+      addForm.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var val = addIn.value.trim();
+        if (!val) { addIn.focus(); return; }
+        var arr = loadSecCustom(sec.id);
+        arr.push({ id: String(Date.now()), name: val });
+        saveSecCustom(sec.id, arr);
+        renderSections();
+        updateCounts();
+        applyFilter();
+      });
+
+      card.appendChild(addToggle);
+      card.appendChild(addForm);
+      root.appendChild(card);
+    });
+  }
+
+  function renderCustom() {
+    var listEl = document.getElementById("customList");
+    var emptyEl = document.getElementById("customEmpty");
+    listEl.innerHTML = "";
+    var tab = curTab();
+    var arr = loadCustom();
+    arr.forEach(function (it, idx) {
+      listEl.appendChild(makeRow(tab.customChkPrefix + it.id, it.name, "", null, function () {
+        var list = loadCustom();
+        var item = list[idx];
+        if (item) {
+          try { localStorage.removeItem(tab.customChkPrefix + item.id); } catch (e) {}
+        }
+        list.splice(idx, 1);
+        saveCustom(list);
+        renderCustom();
+        updateCounts();
+        applyFilter();
+      }));
+    });
+    emptyEl.classList.toggle("show", arr.length === 0);
+  }
+
+  function updateCounts() {
+    var totalAll = 0;
+    var doneAll = 0;
+    var tab = curTab();
+
+    tab.sections.forEach(function (sec) {
+      var done = 0;
+      sec.items.forEach(function (it) {
+        if (isChecked(tab.chkPrefix + it.id)) done++;
+      });
+      var secCustom = loadSecCustom(sec.id);
+      secCustom.forEach(function (it) {
+        if (isChecked("chk_sec_" + sec.id + "_" + it.id)) done++;
+      });
+      var secTotal = sec.items.length + secCustom.length;
+      totalAll += secTotal;
+      doneAll += done;
+      var el = document.getElementById("cnt_" + sec.id);
+      if (el) el.textContent = done + "/" + secTotal;
+    });
+
+    var custom = loadCustom();
+    var cDone = 0;
+    custom.forEach(function (it) {
+      if (isChecked(tab.customChkPrefix + it.id)) cDone++;
+    });
+    totalAll += custom.length;
+    doneAll += cDone;
+    document.getElementById("customCount").textContent = cDone + "/" + custom.length;
+
+    document.getElementById("doneCount").textContent = doneAll;
+    document.getElementById("totalCount").textContent = totalAll;
+    var pct = totalAll > 0 ? Math.round((doneAll / totalAll) * 100) : 0;
+    document.getElementById("pctText").textContent = pct + "% 완료";
+    document.getElementById("barFill").style.width = pct + "%";
+  }
+
+  function applyFilter() {
+    curTab().sections.forEach(function (sec) {
+      var card = document.querySelector('[data-sec="' + sec.id + '"]');
+      if (!card) return;
+      var rows = card.querySelectorAll(".item");
+      var visible = 0;
+      rows.forEach(function (r) {
+        var checked = r.classList.contains("checked");
+        var show = filter === "all" || (filter === "todo" && !checked) || (filter === "done" && checked);
+        r.classList.toggle("hidden", !show);
+        if (show) visible++;
+      });
+      var empty = document.getElementById("empty_" + sec.id);
+      if (empty) empty.classList.toggle("show", visible === 0);
+    });
+
+    var customRows = document.querySelectorAll("#customList .item");
+    var cVisible = 0;
+    customRows.forEach(function (r) {
+      var checked = r.classList.contains("checked");
+      var show = filter === "all" || (filter === "todo" && !checked) || (filter === "done" && checked);
+      r.classList.toggle("hidden", !show);
+      if (show) cVisible++;
+    });
+    var customEmpty = document.getElementById("customEmpty");
+    if (customRows.length === 0) {
+      customEmpty.textContent = "따로 챙길 물건이 있으면 아래에서 추가해 보세요.";
+      customEmpty.classList.add("show");
+    } else if (cVisible === 0) {
+      customEmpty.textContent = "해당하는 항목이 없어요.";
+      customEmpty.classList.add("show");
+    } else {
+      customEmpty.classList.remove("show");
+    }
+  }
+
+  function renderActiveTab() {
+    var tab = curTab();
+    document.querySelectorAll(".tab-btn").forEach(function (btn) {
+      var isActive = btn.dataset.tab === activeTab;
+      btn.classList.toggle("active", isActive);
+      btn.setAttribute("aria-selected", String(isActive));
+    });
+    document.getElementById("heroTitle").textContent = tab.title;
+    document.getElementById("heroSub").textContent = tab.sub;
+    document.getElementById("heroTipText").innerHTML = tab.tip;
+    document.getElementById("addInput").placeholder = tab.placeholder;
+    document.getElementById("confirmMsg").textContent = tab.confirmMsg;
+    document.getElementById("footText").innerHTML = tab.foot;
+    document.getElementById("confirmBar").classList.remove("open");
+
+    document.getElementById("provCard").style.display = activeTab === "bag" ? "" : "none";
+    document.getElementById("nbTipsCard").style.display = activeTab === "newborn" ? "" : "none";
+
+    renderSections();
+    renderCustom();
+    updateCounts();
+    applyFilter();
+  }
+
+  // Tab switch
+  document.querySelectorAll(".tab-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var next = btn.dataset.tab;
+      if (next === activeTab || !TABS[next]) return;
+      activeTab = next;
+      try { sessionStorage.setItem(TAB_SESSION_KEY, activeTab); } catch (e) {}
+      renderActiveTab();
+    });
+  });
+
+  // Newborn tips accordion
+  var nbTipsToggle = document.getElementById("nbTipsToggle");
+  var nbTipsBody = document.getElementById("nbTipsBody");
+  nbTipsToggle.addEventListener("click", function () {
+    var open = nbTipsToggle.getAttribute("aria-expanded") === "true";
+    nbTipsToggle.setAttribute("aria-expanded", String(!open));
+    nbTipsBody.classList.toggle("open", !open);
+  });
+
+  // Accordion
+  var provToggle = document.getElementById("provToggle");
+  var provBody = document.getElementById("provBody");
+  provToggle.addEventListener("click", function () {
+    var open = provToggle.getAttribute("aria-expanded") === "true";
+    provToggle.setAttribute("aria-expanded", String(!open));
+    provBody.classList.toggle("open", !open);
+  });
+
+  // Provided items add & restore
+  document.getElementById("provAddForm").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var tIn = document.getElementById("provAddTitle");
+    var dIn = document.getElementById("provAddDesc");
+    var nt = tIn.value.trim();
+    if (!nt) { tIn.focus(); return; }
+    var arr = loadProv();
+    arr.push({ id: "p_" + Date.now(), title: nt, desc: dIn.value.trim() });
+    saveProv(arr);
+    tIn.value = "";
+    dIn.value = "";
+    renderProv();
+  });
+
+  var provConfirm = document.getElementById("provConfirm");
+  document.getElementById("provRestoreBtn").addEventListener("click", function () {
+    provConfirm.classList.toggle("open");
+  });
+  document.getElementById("provConfirmNo").addEventListener("click", function () {
+    provConfirm.classList.remove("open");
+  });
+  document.getElementById("provConfirmYes").addEventListener("click", function () {
+    clearProv();
+    editingProvId = null;
+    provConfirm.classList.remove("open");
+    renderProv();
+  });
+
+  // Filter chips
+  document.querySelectorAll(".chip").forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      document.querySelectorAll(".chip").forEach(function (c) { c.classList.remove("active"); });
+      chip.classList.add("active");
+      filter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  // Reset inline confirmation
+  var confirmBar = document.getElementById("confirmBar");
+  document.getElementById("resetToggle").addEventListener("click", function () {
+    confirmBar.classList.toggle("open");
+  });
+  document.getElementById("confirmNo").addEventListener("click", function () {
+    confirmBar.classList.remove("open");
+  });
+  document.getElementById("confirmYes").addEventListener("click", function () {
+    var tab = curTab();
+    tab.sections.forEach(function (sec) {
+      sec.items.forEach(function (it) { setChecked(tab.chkPrefix + it.id, false); });
+      loadSecCustom(sec.id).forEach(function (it) { setChecked("chk_sec_" + sec.id + "_" + it.id, false); });
+    });
+    loadCustom().forEach(function (it) { setChecked(tab.customChkPrefix + it.id, false); });
+    if (activeTab === "bag") {
+      loadProv().forEach(function (it) { setChecked("chk_prov_" + it.id, false); });
+      renderProv();
+    }
+    confirmBar.classList.remove("open");
+    renderSections();
+    renderCustom();
+    updateCounts();
+    applyFilter();
+  });
+
+  // Add custom item
+  document.getElementById("addForm").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var input = document.getElementById("addInput");
+    var val = input.value.trim();
+    if (!val) return;
+    var arr = loadCustom();
+    arr.push({ id: String(Date.now()), name: val });
+    saveCustom(arr);
+    input.value = "";
+    renderCustom();
+    updateCounts();
+    applyFilter();
+  });
+
+  renderProv();
+  renderActiveTab();
+})();
+</script>
+</body>
+</html>
